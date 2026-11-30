@@ -1,6 +1,8 @@
+import logoBg from '../../assets/img/dc-logo-bg.png';
+
 export default function LinkFooter() {
     const linkHead0 = <h6>Titolo lista</h6>;
-    const linkImgBg = <img src="src\assets\img\dc-logo-bg.png" alt="DC logo background" />
+    const linkImgBg = <img src={logoBg} alt="DC logo background" />
     const linkList0 = <>
     <ul>
         <li>text</li>
