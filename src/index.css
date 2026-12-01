@@ -1,3 +1,15 @@
+:root {
+    --dc-blue: #0282f9;
+    --dc-blue-dark: #0a66c8;
+    --dc-black: #1c1c1c;
+    --dc-gray: #303030;
+    --dc-text-muted: #b5b5b5;
+}
+
+body {
+    background-color: var(--dc-black);
+}
+
 /* Rimosso toggler dalla navbar*/
 
 .dropdown-toggle::after{

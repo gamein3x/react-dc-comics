@@ -1,0 +1,4 @@
+.jumbotron {
+    height: clamp(200px, 30vw, 450px);
+    background: url('../../assets/img/jumbotron.jpg') center 15% / cover no-repeat;
+}

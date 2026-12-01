@@ -2,3 +2,28 @@
     width: 100px;
     padding: 10px 0;
 }
+
+.navLink {
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-bottom: 3px solid transparent;
+}
+
+.navLink:hover,
+.navLink:focus-visible,
+.navLink[aria-expanded="true"] {
+    color: var(--dc-blue-dark) !important;
+    border-bottom-color: var(--dc-blue);
+}
+
+.dropItem:active {
+    background-color: var(--dc-blue-dark);
+}
+
+/* Menu mobile: il bottone resta allineato al logo anche quando il menu è aperto */
+@media (max-width: 991.98px) {
+    .navBox {
+        padding-top: 32px;
+    }
+}

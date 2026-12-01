@@ -1,9 +1,10 @@
 import Navbar from "./Navbar";
+import styles from "./Header.module.css";
 
 export default function Header() {
     return (
-        <div className="bg-body-tertiary">
+        <header className={`${styles.header} bg-body-tertiary`}>
             <Navbar />
-        </div>
+        </header>
     );
 }

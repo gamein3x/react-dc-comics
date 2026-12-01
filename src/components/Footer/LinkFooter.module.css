@@ -1,0 +1,48 @@
+.linkFooter {
+    overflow: hidden;
+    background: url('../../assets/img/footer-bg.jpg') center / cover no-repeat;
+}
+
+.inner {
+    position: relative;
+    min-height: 320px;
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+}
+
+.linkBox {
+    position: relative;
+    z-index: 1;
+}
+
+.linkBox h6 {
+    margin-bottom: 0.75rem;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.linkBox ul {
+    margin: 0;
+    padding: 0;
+    color: var(--dc-text-muted);
+    font-size: 0.9rem;
+    list-style: none;
+}
+
+/* Logo più alto del footer, tagliato sopra e sotto */
+.logoBg {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    width: 420px;
+    transform: translateY(-50%);
+}
+
+@media (max-width: 767.98px) {
+    .logoBg {
+        right: -80px;
+        width: 320px;
+        opacity: 0.35;
+    }
+}

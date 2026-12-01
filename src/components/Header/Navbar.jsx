@@ -14,7 +14,7 @@ const navLogo = (
 
 const navLink = (title, idx) => (
     <a
-        className="nav-link dropdown-toggle"
+        className={`nav-link dropdown-toggle ${styles.navLink}`}
         href="#"
         id={`navbarDropdown-${idx}`}
         role="button"
@@ -29,7 +29,7 @@ const navDropList = (item, idx) => (
     <ul className="dropdown-menu" aria-labelledby={`navbarDropdown-${idx}`}>
         {item.itemList.map((li, key) => (
             <li key={key}>
-                <a className="dropdown-item" href="#">
+                <a className={`dropdown-item ${styles.dropItem}`} href="#">
                     {li}
                 </a>
             </li>
@@ -47,11 +47,11 @@ const navListItem = navData.map((item, idx) => (
 
 
 const navbar = (
-    <div className="head-item1">
+    <div className={`${styles.navBox} head-item1`}>
         <nav className="navbar navbar-expand-lg bg-body-tertiary">
-            <div className="container-fluid">
+            <div className="container-fluid px-0">
                 <button
-                    className="navbar-toggler"
+                    className="navbar-toggler ms-auto"
                     type="button"
                     data-bs-toggle="collapse"
                     data-bs-target="#navbarNavDropdown"
@@ -70,7 +70,7 @@ const navbar = (
 );
 
 const headContentBox = (
-    <div className="d-flex justify-content-around align-items-center my-1 h2">
+    <div className="container d-flex justify-content-between align-items-start align-items-lg-center">
         {navLogo}
         {navbar}
     </div>

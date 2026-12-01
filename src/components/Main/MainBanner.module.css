@@ -1,0 +1,41 @@
+.banner {
+    padding: 2.5rem 0;
+    background-color: var(--dc-blue-dark);
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem 2rem;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.icon {
+    width: 45px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.text {
+    margin: 0;
+    color: #fff;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 991.98px) {
+    .list {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .list {
+        flex-direction: column;
+    }
+}
