@@ -19,6 +19,7 @@
 
 .dropItem:active {
     background-color: var(--dc-blue-dark);
+    overflow: hidden;
 }
 
 /* Menu mobile: il bottone resta allineato al logo anche quando il menu è aperto */
